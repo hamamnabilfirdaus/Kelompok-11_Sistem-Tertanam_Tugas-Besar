@@ -1,4 +1,4 @@
-# Predictive Minetenance Prediktif Berbasis AI untuk Motor Listrik  
+# Predictive Minetenance Berbasis AI untuk Motor Listrik  
 
 Tugas Besar Sistem Tertanam – Kelompok 11 / EL-48-05
 
